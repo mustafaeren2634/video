@@ -1,0 +1,77 @@
+{
+ "title": "What If Asteroid 2024 YR4 Had Hit the Moon?",
+ "aspect_ratio": "16:9",
+ "resolution": "1080p",
+ "scenes": [
+  {
+   "id": "S01",
+   "role": "hook",
+   "text": "On December 22nd, 2032, a rock about sixty meters wide will sweep past the Moon. For a while, astronomers gave it a real chance of hitting Earth. Then, a real chance of hitting the Moon. This is how those odds climbed, how one telescope erased them, and what we would have seen if it hadn't."
+  },
+  {
+   "id": "S02",
+   "role": "discovery",
+   "text": "It starts on December 27th, 2024. A survey telescope in Chile, part of the ATLAS network, spots a faint dot drifting against the stars. It's named 2024 Y R 4. A few nights of tracking give a rough orbit, and that orbit brings it back through our neighborhood in 2032."
+  },
+  {
+   "id": "S03",
+   "role": "mechanism",
+   "text": "Here's the strange part. With only a few observations, we can't know exactly where the asteroid will be. So astronomers draw a cloud of every position that still fits the data. If Earth sits inside that cloud, there's a chance of impact. As new observations arrive, the cloud shrinks. If Earth is still inside, it fills a bigger share of the cloud. So the odds go up, even though the danger hasn't changed at all."
+  },
+  {
+   "id": "S04",
+   "role": "peak",
+   "text": "That's exactly what happened. On February 18th, 2025, NASA put the chance of an Earth impact at 3.1 percent. The highest ever recorded for an object this size."
+  },
+  {
+   "id": "S05",
+   "role": "reversal",
+   "text": "Then, more observations. The cloud kept shrinking, and within days it slid off Earth completely. The Earth impact chance fell to practically zero. But one other world was still inside the cloud. The Moon."
+  },
+  {
+   "id": "S06",
+   "role": "setup",
+   "text": "By mid 2025, the chance of a lunar impact was around four percent. Then the asteroid moved too close to the Sun in our sky to observe. For months, no one could narrow it down. So scientists asked the obvious question. If it does hit the Moon, what happens?"
+  },
+  {
+   "id": "S07",
+   "role": "energy",
+   "text": "Start with the impact. Sixty meters of rock, arriving at many kilometers per second. Estimates put the energy at roughly six million tons of TNT. About four hundred times the Hiroshima bomb, released in an instant, on a world with no air to soften it."
+  },
+  {
+   "id": "S08",
+   "role": "crater",
+   "text": "That energy digs a crater about one kilometer across. If it struck the side facing us, telescopes could catch a brief flash, and the Moon would gain its newest bright crater."
+  },
+  {
+   "id": "S09",
+   "role": "ejecta",
+   "text": "But the crater isn't the interesting part. The Moon's gravity is weak. One study estimated that up to a hundred million kilograms of lunar rock could be launched faster than the Moon's escape speed. Most would drift into orbit around the Sun. Some, depending on where it hit, could head for Earth."
+  },
+  {
+   "id": "S10",
+   "role": "meteors",
+   "text": "Over the following days, that debris would reach our atmosphere. The same study estimated meteor rates ten to a thousand times higher than normal for a few days. Most grains would be tiny, burning up high in the sky. On the ground, we'd be safe. The atmosphere does that job for us."
+  },
+  {
+   "id": "S11",
+   "role": "satellites",
+   "text": "Satellites have no atmosphere above them. A grain smaller than a peppercorn, moving many kilometers per second, can pit a solar panel or damage a sensor. The researchers estimated hundreds to thousands of these hits across the satellite fleet, and some debris could linger near Earth for years."
+  },
+  {
+   "id": "S12",
+   "role": "reveal",
+   "text": "So everyone waited. In February 2026, the James Webb Space Telescope looked twice, eight days apart. The asteroid was extremely faint, but Webb pinned down its position. The cloud of possible paths shrank more than thirty times, and it no longer touched the Moon. The new prediction: a miss of about 22,900 kilometers from the Moon's center."
+  },
+  {
+   "id": "S13",
+   "role": "recap",
+   "text": "So the odds never meant the danger was growing. They rose because the uncertainty was shrinking, and they fell because a better measurement arrived. The rock was always going to miss. We just didn't know it yet."
+  },
+  {
+   "id": "S14",
+   "role": "outro",
+   "text": "It returns near Earth in 2028, and astronomers will be watching. Which near miss should we explore next?"
+  }
+ ]
+}

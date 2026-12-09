@@ -25,3 +25,10 @@ Verify every number against the primary source before it goes into a script.
 - Betelgeuse: ~400-day cycle; Great Dimming 2019–20; supernova "soon" = 10,000–100,000 years.
   https://skyatnightmagazine.com/news/betelgeuse-brightens-supernova
   https://www.space.com/is-betelgeuse-going-supernova
+
+## Correction (2026-12-09)
+The lunar-impact figure above (~4%, 4.3% on 3 Jun 2025) is outdated. JWST NIRCam observations on
+18 and 26 Feb 2026 shrank the uncertainty more than 30x; the predicted miss is about 22,900 ± 800 km
+from the Moon's centre, so a lunar impact is ruled out and 2024 YR4 was removed from NASA's Sentry
+list (reported 5 Mar 2026; de Wit et al. 2026, ApJL, arXiv:2605.20498). The YR4 video therefore
+treats the impact as a hypothetical ("had hit").

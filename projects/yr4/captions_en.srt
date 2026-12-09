@@ -1,0 +1,275 @@
+1
+00:00:01,000 --> 00:00:08,710
+On December 22nd, 2032, a rock about sixty meters wide will sweep past the Moon.
+
+2
+00:00:08,840 --> 00:00:12,990
+For a while, astronomers gave it a real chance of hitting Earth.
+
+3
+00:00:13,080 --> 00:00:15,910
+Then, a real chance of hitting the Moon.
+
+4
+00:00:16,040 --> 00:00:20,350
+This is how those odds climbed, how one telescope erased them,
+
+5
+00:00:20,280 --> 00:00:22,990
+and what we would have seen if it hadn't.
+
+6
+00:00:25,686 --> 00:00:29,596
+It starts on December 27th, 2024.
+
+7
+00:00:29,526 --> 00:00:33,436
+A survey telescope in Chile, part of the ATLAS network,
+
+8
+00:00:33,366 --> 00:00:37,116
+spots a faint dot drifting against the stars.
+
+9
+00:00:37,006 --> 00:00:40,876
+It's named 2024 YR4.
+
+10
+00:00:40,806 --> 00:00:43,596
+A few nights of tracking give a rough orbit,
+
+11
+00:00:43,526 --> 00:00:48,076
+and that orbit brings it back through our neighborhood in 2032.
+
+12
+00:00:49,190 --> 00:00:51,020
+Here's the strange part.
+
+13
+00:00:51,110 --> 00:00:56,420
+With only a few observations, we can't know exactly where the asteroid will be.
+
+14
+00:00:56,550 --> 00:01:01,180
+So astronomers draw a cloud of every position that still fits the data.
+
+15
+00:01:01,670 --> 00:01:05,700
+If Earth sits inside that cloud, there's a chance of impact.
+
+16
+00:01:05,830 --> 00:01:09,220
+As new observations arrive, the cloud shrinks.
+
+17
+00:01:09,350 --> 00:01:13,820
+If Earth is still inside, it fills a bigger share of the cloud.
+
+18
+00:01:13,790 --> 00:01:18,380
+So the odds go up, even though the danger hasn't changed at all.
+
+19
+00:01:19,486 --> 00:01:21,476
+That's exactly what happened.
+
+20
+00:01:21,806 --> 00:01:29,236
+On February 18th, 2025, NASA put the chance of an Earth impact at 3.1 percent.
+
+21
+00:01:29,326 --> 00:01:32,916
+The highest ever recorded for an object this size.
+
+22
+00:01:34,030 --> 00:01:36,180
+Then, more observations.
+
+23
+00:01:36,510 --> 00:01:41,620
+The cloud kept shrinking, and within days it slid off Earth completely.
+
+24
+00:01:42,030 --> 00:01:45,220
+The Earth impact chance fell to practically zero.
+
+25
+00:01:45,630 --> 00:01:48,740
+But one other world was still inside the cloud.
+
+26
+00:01:49,070 --> 00:01:50,260
+The Moon.
+
+27
+00:01:51,969 --> 00:01:57,719
+By mid 2025, the chance of a lunar impact was around four percent.
+
+28
+00:01:57,889 --> 00:02:02,759
+Then the asteroid moved too close to the Sun in our sky to observe.
+
+29
+00:02:02,729 --> 00:02:06,039
+For months, no one could narrow it down.
+
+30
+00:02:06,009 --> 00:02:08,759
+So scientists asked the obvious question.
+
+31
+00:02:09,089 --> 00:02:12,119
+If it does hit the Moon, what happens?
+
+32
+00:02:14,027 --> 00:02:15,617
+Start with the impact.
+
+33
+00:02:15,547 --> 00:02:20,417
+Sixty meters of rock, arriving at many kilometers per second.
+
+34
+00:02:20,827 --> 00:02:25,457
+Estimates put the energy at roughly six million tons of TNT.
+
+35
+00:02:25,867 --> 00:02:29,217
+About four hundred times the Hiroshima bomb,
+
+36
+00:02:29,347 --> 00:02:34,017
+released in an instant, on a world with no air to soften it.
+
+37
+00:02:35,128 --> 00:02:39,158
+That energy digs a crater about one kilometer across.
+
+38
+00:02:39,288 --> 00:02:44,158
+If it struck the side facing us, telescopes could catch a brief flash,
+
+39
+00:02:44,048 --> 00:02:47,198
+and the Moon would gain its newest bright crater.
+
+40
+00:02:48,713 --> 00:02:51,103
+But the crater isn't the interesting part.
+
+41
+00:02:51,513 --> 00:02:53,503
+The Moon's gravity is weak.
+
+42
+00:02:53,913 --> 00:02:58,383
+One study estimated that up to a hundred million kilograms of lunar rock
+
+43
+00:02:58,633 --> 00:03:02,063
+could be launched faster than the Moon's escape speed.
+
+44
+00:03:02,233 --> 00:03:04,903
+Most would drift into orbit around the Sun.
+
+45
+00:03:05,033 --> 00:03:08,703
+Some, depending on where it hit, could head for Earth.
+
+46
+00:03:09,814 --> 00:03:14,004
+Over the following days, that debris would reach our atmosphere.
+
+47
+00:03:14,134 --> 00:03:19,324
+The same study estimated meteor rates ten to a thousand times higher than normal
+
+48
+00:03:19,254 --> 00:03:20,724
+for a few days.
+
+49
+00:03:20,854 --> 00:03:24,444
+Most grains would be tiny, burning up high in the sky.
+
+50
+00:03:24,774 --> 00:03:26,844
+On the ground, we'd be safe.
+
+51
+00:03:26,934 --> 00:03:29,404
+The atmosphere does that job for us.
+
+52
+00:03:30,523 --> 00:03:33,633
+Satellites have no atmosphere above them.
+
+53
+00:03:33,523 --> 00:03:38,193
+A grain smaller than a peppercorn, moving many kilometers per second,
+
+54
+00:03:38,163 --> 00:03:41,473
+can pit a solar panel or damage a sensor.
+
+55
+00:03:41,363 --> 00:03:46,833
+The researchers estimated hundreds to thousands of these hits across the satellite fleet,
+
+56
+00:03:46,803 --> 00:03:50,193
+and some debris could linger near Earth for years.
+
+57
+00:03:51,311 --> 00:03:53,301
+So everyone waited.
+
+58
+00:03:53,791 --> 00:04:00,501
+In February 2026, the James Webb Space Telescope looked twice, eight days apart.
+
+59
+00:04:00,671 --> 00:04:05,701
+The asteroid was extremely faint, but Webb pinned down its position.
+
+60
+00:04:05,871 --> 00:04:10,021
+The cloud of possible paths shrank more than thirty times,
+
+61
+00:04:09,911 --> 00:04:12,341
+and it no longer touched the Moon.
+
+62
+00:04:12,231 --> 00:04:18,581
+The new prediction: a miss of about 22,900 kilometers from the Moon's center.
+
+63
+00:04:21,100 --> 00:04:24,530
+So the odds never meant the danger was growing.
+
+64
+00:04:24,500 --> 00:04:27,730
+They rose because the uncertainty was shrinking,
+
+65
+00:04:27,660 --> 00:04:31,170
+and they fell because a better measurement arrived.
+
+66
+00:04:31,100 --> 00:04:33,730
+The rock was always going to miss.
+
+67
+00:04:33,660 --> 00:04:35,250
+We just didn't know it yet.
+
+68
+00:04:36,749 --> 00:04:42,179
+It returns near Earth in 2028, and astronomers will be watching.
+
+69
+00:04:42,349 --> 00:04:45,139
+Which near miss should we explore next?
