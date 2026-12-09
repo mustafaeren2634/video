@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "PatrickHand"; src: url("fonts/PatrickHand-Regular.ttf"); }
+@font-face { font-family: "Bebas"; src: url("fonts/BebasNeue-Regular.ttf"); }
+@font-face { font-family: "Caveat"; src: url("fonts/Caveat-VF.ttf"); }
+html,body { margin:0; background:#000; }
+</style></head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="lib.js"></script>
+<script>
+// YouTube thumbnail for episode 1 (same style as episode 2's)
+const ctx = document.getElementById('c').getContext('2d');
+function stamp(ctx, x, y, str, color, rot, size) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  ctx.font = `${size}px ${FONT_BIG}`; ctx.letterSpacing = '4px'; const w = ctx.measureText(str).width + 70, h = size + 40;
+  ctx.fillStyle = 'rgba(255,255,255,0.8)'; roundRect(ctx, -w / 2, -h / 2, w, h, 14); ctx.fill();
+  ctx.strokeStyle = color; ctx.lineWidth = 10; roundRect(ctx, -w / 2, -h / 2, w, h, 14); ctx.stroke();
+  ctx.restore();
+  text(ctx, str, x, y + 4, { size, font: FONT_BIG, color, letter: 4, shadow: false, rot });
+}
+function drawThumb() {
+  ctx.fillStyle = '#16110E'; ctx.fillRect(0, 0, 1920, 1080);
+  const g = ctx.createRadialGradient(600, 650, 80, 600, 650, 580);
+  g.addColorStop(0, '#FFF1D2'); g.addColorStop(0.6, '#F2D9A8'); g.addColorStop(1, 'rgba(242,217,168,0)');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(600, 650, 580, 0, Math.PI * 2); ctx.fill();
+  // golden glow behind the tulip
+  const h = ctx.createRadialGradient(430, 420, 20, 430, 420, 300);
+  h.addColorStop(0, 'rgba(255,200,80,0.75)'); h.addColorStop(1, 'rgba(255,200,80,0)');
+  ctx.fillStyle = h; ctx.beginPath(); ctx.arc(430, 420, 300, 0, Math.PI * 2); ctx.fill();
+  tulip(ctx, 430, 1000, 4.0, 0.03, true, 1);
+  // Jan (YOU), shocked, arms up
+  stick(ctx, { x: 860, y: 1010, s: 2.7, t: 0.3, face: -1, scarf: true, bob: 0, mouth: 'o', arms: { l: [1.75, 0.85], r: [-1.75, -0.85] } });
+  // the price
+  stamp(ctx, 1380, 640, '= 1 BULB', '#FF4A35', -0.1, 125);
+  text(ctx, '17 YEARS', 1440, 160, { size: 220, font: FONT_BIG, color: '#FFD447', letter: 4, stroke: 18, strokeColor: '#0E0C0B', dark: true, glow: 30 });
+  text(ctx, 'OF WAGES?', 1440, 370, { size: 200, font: FONT_BIG, color: '#FFFFFF', letter: 4, stroke: 18, strokeColor: '#0E0C0B', dark: true, glow: 30 });
+  ctx.save(); ctx.fillStyle = '#C98A12'; roundRect(ctx, 50, 50, 230, 110, 18); ctx.fill(); ctx.restore();
+  text(ctx, '1637', 165, 108, { size: 100, font: FONT_BIG, color: '#16110E', shadow: false, letter: 4 });
+}
+window.ready = (async () => {
+  await Promise.all([document.fonts.load('60px "PatrickHand"'), document.fonts.load('60px "Bebas"'), document.fonts.load('60px "Caveat"')]);
+  drawThumb(); return true;
+})();
+</script>
+</body></html>
