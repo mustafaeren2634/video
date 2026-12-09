@@ -16,8 +16,10 @@ N = int(math.ceil(DUR * SR))
 rng = np.random.default_rng(2032)
 
 
-def g(sid, off):            # scene-relative VO time -> global seconds
-    return T[sid]["vo_start"] + off
+from timewarp import from_ref
+
+def g(sid, off):            # reference-take scene time -> global seconds in current take
+    return T[sid]["vo_start"] + from_ref(sid, off)
 
 
 def keyframes(pts, n=N):

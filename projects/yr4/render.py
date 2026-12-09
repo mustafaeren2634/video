@@ -8,6 +8,7 @@ are seconds relative to the start of that scene's narration clip.
 import cairo, math, json, random, sys, subprocess
 import numpy as np
 from cues import CUES
+from timewarp import to_ref
 
 W, H, FPS = 1920, 1080, 30
 TL = json.load(open("timeline.json"))
@@ -819,7 +820,8 @@ def draw_frame(ctx, gt):
     background(ctx, gt)
     for sc in TL:
         if sc["start"] - 0.001 <= gt < sc["end"] + 0.001:
-            SCENES[sc["id"]](ctx, gt - sc["vo_start"], gt, sc)
+            d = dict(sc, vo_dur=sc["vo_ref"])  # scenes are authored in reference-take time
+            SCENES[sc["id"]](ctx, to_ref(sc["id"], gt - sc["vo_start"]), gt, d)
             break
 
 def main():
