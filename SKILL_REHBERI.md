@@ -46,7 +46,7 @@ OAuth isteyenler kanalına erişir: kendi bilgisayarında, kendi Google hesabın
 | # | Araç | Durum |
 |---|------|-------|
 | 07 | `yt-dlp` | ✅ kuruldu (2026.12.06) |
-| 16 | `openai-whisper` + FFmpeg | FFmpeg ✅ var · Whisper: aşağıdaki nota bak |
+| 16 | `openai-whisper` + FFmpeg | ✅ ikisi de kuruldu (Whisper 20250625) |
 | 21 | `auto-editor` | ✅ kuruldu (31.12.0) |
 | 22 | `seedprod/video-editor-for-claude-code` | 📄 tek Python betiği; ekran kaydı için kendi bilgisayarında çalıştır |
 
