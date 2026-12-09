@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "youtube-transcript": {
+      "command": "npx",
+      "args": ["-y", "@kimtaeyoon83/mcp-server-youtube-transcript"]
+    },
+    "youtube-data": {
+      "command": "npx",
+      "args": ["-y", "@kirbah/mcp-youtube"],
+      "env": { "YOUTUBE_API_KEY": "${YOUTUBE_API_KEY:-}" }
+    }
+  }
+}
