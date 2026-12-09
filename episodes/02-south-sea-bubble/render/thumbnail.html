@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "PatrickHand"; src: url("fonts/PatrickHand-Regular.ttf"); }
+@font-face { font-family: "Bebas"; src: url("fonts/BebasNeue-Regular.ttf"); }
+@font-face { font-family: "Caveat"; src: url("fonts/Caveat-VF.ttf"); }
+html,body { margin:0; background:#000; }
+</style></head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="timeline.js"></script>
+<script src="lib.js"></script>
+<script src="scenes.js"></script>
+<script>
+// YouTube thumbnail for episode 2 (rendered at 1920x1080, downscaled to 1280x720)
+const ctx = document.getElementById('c').getContext('2d');
+function drawThumb() {
+  // dark warm background + spotlight on Newton
+  ctx.fillStyle = '#16110E'; ctx.fillRect(0, 0, 1920, 1080);
+  { const g = ctx.createRadialGradient(560, 640, 80, 560, 640, 560); g.addColorStop(0, '#FFF1D2'); g.addColorStop(0.6, '#F2D9A8'); g.addColorStop(1, 'rgba(242,217,168,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(560, 640, 560, 0, Math.PI * 2); ctx.fill(); }
+  // the price line: climbs, peaks, then falls off the edge (right side)
+  const pts = [[1000, 1000], [1150, 960], [1280, 880], [1400, 700], [1500, 530], [1570, 480], [1650, 590], [1750, 850], [1840, 1120]];
+  ctx.save(); ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.shadowColor = 'rgba(255,70,50,0.8)'; ctx.shadowBlur = 40;
+  const grad = ctx.createLinearGradient(1000, 0, 1840, 0);
+  grad.addColorStop(0, '#5BCB6E'); grad.addColorStop(0.6, '#F2C14E'); grad.addColorStop(0.72, '#FF6A50'); grad.addColorStop(1, '#FF3B2A');
+  ctx.strokeStyle = grad; ctx.lineWidth = 26;
+  ctx.beginPath(); pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.stroke(); ctx.restore();
+  // arrowhead on the falling end
+  ctx.save(); ctx.fillStyle = '#FF3B2A'; ctx.translate(1826, 1060); ctx.rotate(1.22); ctx.beginPath(); ctx.moveTo(60, 0); ctx.lineTo(-30, -45); ctx.lineTo(-30, 45); ctx.closePath(); ctx.fill(); ctx.restore();
+  // Newton, head in hands
+  newton(ctx, 560, 1010, 3.1, 0.3, { arms: { l: [1.75, 0.85], r: [-1.75, -0.85] }, mouth: 'o', bob: 0 });
+  // loss stamp
+  stamp(ctx, 1130, 660, '−£20,000', 1, '#FF4A35', -0.1, 125);
+  // headline
+  text(ctx, 'EVEN NEWTON', 1300, 150, { size: 190, font: FONT_BIG, color: '#FFD447', letter: 4, stroke: 18, strokeColor: '#0E0C0B', dark: true, glow: 30 });
+  text(ctx, 'LOST', 1500, 325, { size: 230, font: FONT_BIG, color: '#FFFFFF', letter: 6, stroke: 20, strokeColor: '#0E0C0B', dark: true, glow: 30 });
+  // year badge
+  ctx.save(); ctx.fillStyle = '#C98A12'; roundRect(ctx, 50, 50, 230, 110, 18); ctx.fill(); ctx.restore();
+  text(ctx, '1720', 165, 108, { size: 100, font: FONT_BIG, color: '#16110E', shadow: false, letter: 4 });
+}
+window.ready = (async () => {
+  await Promise.all([document.fonts.load('60px "PatrickHand"'), document.fonts.load('60px "Bebas"'), document.fonts.load('60px "Caveat"')]);
+  drawThumb(); return true;
+})();
+</script>
+</body></html>
