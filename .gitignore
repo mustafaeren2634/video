@@ -2,3 +2,4 @@ episodes/*/render/out/
 episodes/*/render/preview/
 episodes/*/render/node_modules
 episodes/*/*.mp4
+channel/node_modules

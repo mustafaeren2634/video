@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "PatrickHand"; src: url("../episodes/02-south-sea-bubble/render/fonts/PatrickHand-Regular.ttf"); }
+@font-face { font-family: "Bebas"; src: url("../episodes/02-south-sea-bubble/render/fonts/BebasNeue-Regular.ttf"); }
+@font-face { font-family: "Caveat"; src: url("../episodes/02-south-sea-bubble/render/fonts/Caveat-VF.ttf"); }
+html,body { margin:0; background:#000; }
+</style></head>
+<body>
+<canvas id="banner" width="2560" height="1440"></canvas>
+<canvas id="avatar" width="800" height="800"></canvas>
+<script src="../episodes/02-south-sea-bubble/render/lib.js"></script>
+<script>
+// Channel art for "If It Were You": YouTube banner (2560x1440, safe area 1546x423 centred) and profile picture (800x800)
+const BG = '#16110E';
+function glow(ctx, x, y, rx, ry, inner = '#FFF1D2', mid = '#F2D9A8') {
+  ctx.save(); ctx.translate(x, y); ctx.scale(1, ry / rx);
+  const g = ctx.createRadialGradient(0, 0, rx * 0.1, 0, 0, rx);
+  g.addColorStop(0, inner); g.addColorStop(0.55, mid); g.addColorStop(1, 'rgba(242,217,168,0)');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, rx, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+}
+function softGlow(ctx, x, y, r, rgb, a) {
+  const g = ctx.createRadialGradient(x, y, 10, x, y, r);
+  g.addColorStop(0, `rgba(${rgb},${a})`); g.addColorStop(1, `rgba(${rgb},0)`);
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+}
+function drawBanner(ctx) {
+  ctx.fillStyle = BG; ctx.fillRect(0, 0, 2560, 1440);
+  // centre glow behind the safe area
+  glow(ctx, 1280, 720, 1000, 380, 'rgba(255,241,210,0.95)', 'rgba(242,217,168,0.55)');
+  // left of the safe area: the tulip (episode 1); right: Newton (episode 2)
+  softGlow(ctx, 330, 640, 300, '255,200,80', 0.45);
+  tulip(ctx, 330, 900, 2.2, 0.04, true, 1);
+  softGlow(ctx, 2230, 690, 300, '255,200,80', 0.4);
+  stick(ctx, { x: 2230, y: 900, s: 1.45, t: 0.3, hat: 'wig', shirt: '#5B4A7A', face: -1, bob: 0, mouth: 'o', arms: { l: [1.75, 0.85], r: [-1.75, -0.85] }, color: '#F7EEDB', headFill: '#FFF8EC' });
+  coinStack(ctx, 2420, 900, 5, 26);
+  // safe area: YOU + the name + the promise
+  stick(ctx, { x: 700, y: 905, s: 1.55, t: 0.3, scarf: true, bob: 0, mouth: 'smile', arms: POSE.think, shirt: '#B84A5A' });
+  text(ctx, '?', 790, 530, { size: 150, font: FONT_BIG, color: '#C98A12' });
+  text(ctx, 'IF IT WERE YOU', 1430, 660, { size: 210, font: FONT_BIG, letter: 14, color: '#16110E', shadow: false });
+  ctx.save(); ctx.strokeStyle = '#2E8B3E'; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(1020, 775); ctx.lineTo(1840, 775); ctx.stroke(); ctx.restore();
+  text(ctx, "History's biggest money stories.  You make the choices.", 1410, 845, { size: 62, color: '#3A2C22', shadow: false });
+}
+function drawAvatar(ctx) {
+  ctx.fillStyle = BG; ctx.fillRect(0, 0, 800, 800);
+  glow(ctx, 400, 430, 400, 400);
+  // YOU: big head, green scarf, hand on chin, thinking
+  stick(ctx, { x: 400, y: 1330, s: 5.6, t: 0.3, scarf: true, bob: 0, mouth: 'smile', arms: POSE.idle, shirt: '#B84A5A', lw: 6 });
+  text(ctx, '?', 625, 215, { size: 230, font: FONT_BIG, color: '#C98A12', shadow: false });
+}
+window.ready = (async () => {
+  await Promise.all([document.fonts.load('60px "PatrickHand"'), document.fonts.load('60px "Bebas"'), document.fonts.load('60px "Caveat"')]);
+  drawBanner(document.getElementById('banner').getContext('2d'));
+  drawAvatar(document.getElementById('avatar').getContext('2d'));
+  return true;
+})();
+</script>
+</body></html>
