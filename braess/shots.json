@@ -1,0 +1,113 @@
+[
+ {
+  "id": "s01",
+  "start": 0.0,
+  "video": true,
+  "prompt": "The Mayor stands confidently in the middle of a huge elevated city highway, next to a big red and white striped ROAD CLOSED barrier, holding his coffee mug, smug half-lidded smile, looking at the viewer. Behind him the highway stretches toward a skyline of a colorful cartoon city. Low-angle hero shot, morning sunlight.",
+  "motion": 0
+ },
+ {
+  "id": "s02",
+  "start": 2.6,
+  "video": false,
+  "prompt": "High aerial view looking down at a colorful cartoon city completely gridlocked: hundreds of tiny colorful cars stuck bumper-to-bumper on every street and intersection, red brake lights, little honking cartoon drivers with round white heads leaning out of windows. Morning light, long shadows, dense detailed city blocks with brick buildings and glass towers.",
+  "motion": 3
+ },
+ {
+  "id": "s03",
+  "start": 7.7,
+  "video": false,
+  "prompt": "The Engineer proudly presents, arm stretched out, a brand-new giant shiny highway overpass that soars across the city on tall concrete pillars, gleaming fresh asphalt and bright new road signs. He holds rolled blueprints and grins. Wide shot, blue sky, sparkling clean new road, sense of grandeur.",
+  "motion": 2
+ },
+ {
+  "id": "s04",
+  "start": 12.3,
+  "video": true,
+  "prompt": "Opening day ceremony at the entrance of the new highway: a giant red ribbon being cut with huge golden scissors, a crowd of cheering round-headed cartoon citizens throwing hats, colorful confetti and balloons in the air, bunting flags. Festive, bright, joyful. Medium-wide shot.",
+  "motion": 0
+ },
+ {
+  "id": "s05",
+  "start": 15.4,
+  "video": false,
+  "prompt": "The Commuter sits inside his small car stuck in traffic, seen through the windshield, sweating and exhausted, gripping the steering wheel, coffee spilled on his shirt, endless cars and red brake lights ahead of him on the new highway. Close-up, hot hazy afternoon light, frustrated mood.",
+  "motion": 0
+ },
+ {
+  "id": "s06",
+  "start": 18.6,
+  "video": false,
+  "prompt": "Over-the-shoulder view inside many cars at once: a grid of identical car dashboards, every driver's phone navigation screen showing the same glowing blue route arrow pointing onto the new highway. Round-headed cartoon drivers all smiling the same smug smile. Playful, repetitive composition, cool blue screen glow.",
+  "motion": 2
+ },
+ {
+  "id": "s07",
+  "start": 23.2,
+  "video": true,
+  "prompt": "The new elevated highway completely packed with an endless line of colorful cartoon cars, totally stopped, stretching to the horizon, while the old city streets below are almost empty. Drivers honking, steam rising from hot engines. Dramatic high-angle shot, golden hour light.",
+  "motion": 3
+ },
+ {
+  "id": "s08",
+  "start": 28.7,
+  "video": true,
+  "prompt": "At sunrise, the Mayor single-handedly drags a big red and white striped ROAD CLOSED barrier across the on-ramp of the highway, coffee mug in his other hand, completely calm. Orange sunrise sky, long shadows, empty ramp. Medium shot from the side.",
+  "motion": 4
+ },
+ {
+  "id": "s09",
+  "start": 33.2,
+  "video": false,
+  "prompt": "The Angry Citizen screams directly into the camera, face red with rage, veins popping, pointing his finger at the viewer, while behind him an angry crowd of round-headed cartoon citizens holds protest signs and pitchfork-like umbrellas in front of a city hall building. Dramatic low-angle close-up.",
+  "motion": 0
+ },
+ {
+  "id": "s10",
+  "start": 36.6,
+  "video": true,
+  "prompt": "Close-up of the Mayor sitting relaxed on a bench outside city hall, calmly sipping from his white coffee mug with eyes closed, completely unbothered, a little steam rising from the cup, while blurred angry protesters wave signs in the background. Soft warm light, comedic contrast.",
+  "motion": 1
+ },
+ {
+  "id": "s11",
+  "start": 39.9,
+  "video": false,
+  "prompt": "High aerial view of the same colorful cartoon city now with traffic flowing smoothly: cars evenly spread across many different streets, green traffic lights, moving freely, the closed highway quiet. Bright midday sun, clean and calm, satisfying order.",
+  "motion": 1
+ },
+ {
+  "id": "s12",
+  "start": 43.3,
+  "video": false,
+  "prompt": "A large electronic overhead highway sign mounted on a gantry above a city road, with a big BLANK black LED display panel in the center (no numbers, no letters, completely empty dark screen) and a small header label strip above it. Cars flowing smoothly underneath, the Mayor standing on the sidewalk below looking up at the sign, sipping coffee. Front-facing view, sign fills the upper half of the frame, blue sky.",
+  "motion": 0,
+  "sign_box": [
+   0.21,
+   0.25,
+   0.835,
+   0.39
+  ]
+ },
+ {
+  "id": "s13",
+  "start": 47.8,
+  "video": false,
+  "prompt": "The Mayor stands in front of a large green chalkboard in a cozy office, pointing at a simple chalk drawing of a road network: two routes between point A and point B, with a middle shortcut road crossed out with a big X. He has a smug knowing smile and glasses gleaming. Warm interior light.",
+  "motion": 4
+ },
+ {
+  "id": "s14",
+  "start": 51.0,
+  "video": true,
+  "prompt": "A beautiful restored stream running through the middle of a modern city, where an old highway used to be: clear blue water, stepping stones, green plants and trees along stone banks, round-headed cartoon citizens walking, sitting and dipping their feet, a few remaining concrete highway pillars standing as a monument. Glass towers on both sides. Golden afternoon light, peaceful.",
+  "motion": 3
+ },
+ {
+  "id": "s15",
+  "start": 57.3,
+  "video": false,
+  "prompt": "The Mayor rides a small bicycle happily down a wide, empty city road at sunset, coffee mug in the bike's cup holder, winking at the viewer. Warm orange and pink sky, city skyline silhouette, long shadows, calm and satisfying ending shot.",
+  "motion": 1
+ }
+]
